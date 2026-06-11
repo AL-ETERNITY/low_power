@@ -1,4 +1,4 @@
-# FPGA-Based 16-Bit Approximate Booth Multiplier for Low-Power Error-Tolerant Applications
+# FPGA-Based Low-Power 16-Bit Approximate Booth Multiplier for Diverse Error-Tolerant Applications
 
 
 ## Overview
